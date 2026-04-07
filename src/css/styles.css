@@ -1,18 +1,18 @@
 :root {
     /* Modo Claro Default */
     --bg-app: #f1f5f9;
-    --bg-sidebar: #0f172a;
+    --bg-sidebar: #007864;
     --bg-card: #ffffff;
-    --text-primary: #1e293b;
-    --text-secondary: #64748b;
+    --text-primary: #007864;
+    --text-secondary: #000000;
     --border-color: #e2e8f0;
     
-    --primary-color: #3b82f6; 
-    --primary-hover: #2563eb;
+    --primary-color: #007864; 
+    --primary-hover: #007864;
     --danger-color: #ef4444;
     
-    --status-todo: #94a3b8;
-    --status-progress: #3b82f6;
+    --status-todo: #ff0000;
+    --status-progress: #ffd500;
     --status-done: #10b981;
 
     --badge-high-bg: #fee2e2; --badge-high-text: #991b1b;
@@ -22,7 +22,7 @@
  
 /*  Modo Oscuro */
 [data-theme="dark"] {
-    --bg-app: #0f172a; 
+    --bg-app: #007864; 
     --bg-sidebar: #1e293b; 
     --bg-card: #1e293b; 
     --text-primary: #f1f5f9; 
