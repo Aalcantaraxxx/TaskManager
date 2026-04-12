@@ -1,0 +1,16 @@
+name: Mi Primer Commit en Actions
+
+
+on:
+  push:
+    branches: [ main ] # Cambia 'main' por el nombre de tu rama si es distinta
+
+jobs:
+  saludo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout del código
+        uses: actions/checkout@v4
+
+      - name: Ejecutar un mensaje
+        run: echo "¡Hola! Mi primer commit ha activado esta Action con éxito."
